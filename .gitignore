@@ -1,0 +1,21 @@
+# Distribution build output
+dist/
+
+# Embedded Python runtime (if ever extracted locally)
+python/
+
+# Downloaded zips
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
