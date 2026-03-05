@@ -26,10 +26,10 @@ git clone https://github.com/macoisawire/excel_compare.git
 cd excel_compare
 
 # 2. Install dependencies
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 
 # 3. Launch the app
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
 The app opens automatically in your browser at `http://localhost:8501`.
